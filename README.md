@@ -2,7 +2,7 @@
 
 Build and distribute Linux packages easily with [omnipackage](https://omnipackage.org)
 
-Listen music with [mpz](https://mpz-player.org/)
+Listen music with [mpz](https://mpz-player.org/) and [Snowsky Disc portable player custom firmware](https://github.com/olegantonyan/discfw)
 
 Codecs for openSUSE [aka packman-nova](https://packman.omnipackage.org)
 
